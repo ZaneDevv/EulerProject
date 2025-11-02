@@ -89,8 +89,9 @@ int main14()
 
 inline bool isNumberEven(uint64_t x)
 {
-	return x % 2 == 0;
+	return (x & 1) == 0;
 }
+
 
 
 size_t getAmountOfNumbersInCollatzSequence(uint64_t x)
@@ -99,7 +100,7 @@ size_t getAmountOfNumbersInCollatzSequence(uint64_t x)
 
 	while (x > 1)
 	{
-		x = isNumberEven(x) ? (x / 2) : (3 * x + 1);
+		x = isNumberEven(x) ? (x >> 1) : (3 * x + 1);
 		result++;
 	}
 

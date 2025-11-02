@@ -30,7 +30,7 @@ inline bool isOdd(uint64_t);
 
 
 
-int main0()
+int main()
 {
 	// Defining variables
 
@@ -71,5 +71,5 @@ int main0()
 
 inline bool isOdd(uint64_t x)
 {
-	return x % 2 > 0;
+	return (x & 1) == 1;
 }

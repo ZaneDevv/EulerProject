@@ -75,5 +75,5 @@ int main2()
 
 inline bool isEven(uint64_t x)
 {
-	return x % 2 == 0;
+	return (x & 1) == 0;
 }
